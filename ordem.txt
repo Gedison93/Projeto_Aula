@@ -1,0 +1,5 @@
+1 = variaveis
+2 = condicionais
+3 = loop- while
+4 = loop for
+5 = functions 
